@@ -2,7 +2,7 @@
 
 An interactive BI web dashboard for weekly institutional positioning analysis based on **CFTC Commitment of Traders (COT)** reports and **Yahoo Finance** weekly price data.
 
-> **Live Demo:** *(link will be added after Streamlit Cloud deployment)*
+> **Live Demo:**[Open COT Dashboard](https://cot-dashboard-gg2p95ocufwtf9rf9bxytj.streamlit.app/)
 
 ---
 
